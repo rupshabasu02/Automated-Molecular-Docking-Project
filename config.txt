@@ -1,0 +1,17 @@
+receptor = Processed_AChE.pdbqt
+ligand = ligand.pdbqt
+
+center_x = -14.108
+center_y = -43.83
+center_z = 27.66
+
+size_x = 40
+size_y = 40
+size_z = 40
+
+exhaustiveness = 16
+num_modes = 6
+energy_range = 4
+
+
+   
